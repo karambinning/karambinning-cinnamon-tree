@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinnamon Tree — Bangladeshi & Indian kitchen, Loughborough</title>
+<meta name="description" content="A long-standing Bangladeshi & Indian neighbourhood restaurant on Lansdowne Drive, Loughborough. Lamb shank in minted curry, tandoori chicken masala, freshly-baked kulcha. Dine in or order to the door.">
+<meta name="theme-color" content="#1F2A22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..800,30..100&family=Newsreader:opsz,ital,wght@6..72,0..1,400..600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#F0EAD8;
+  --paper-2:#E6DFC9;
+  --moss:#1F2A22;
+  --moss-2:#2F3D33;
+  --ink:#15110B;
+  --bark:#7A4A2A;
+  --bark-dark:#4A2A18;
+  --ember:#B4502A;
+  --sage:#8B9B7E;
+  --rule:rgba(21,17,11,.16);
+  --serif:'Fraunces',ui-serif,Georgia,serif;
+  --read:'Newsreader',ui-serif,Georgia,serif;
+  --maxw:1180px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--read);font-size:18px;line-height:1.55;
+  font-variation-settings:"opsz" 14;
+  background-image:
+    radial-gradient(rgba(74,42,24,.06) 1px,transparent 1px),
+    radial-gradient(rgba(74,42,24,.04) 1px,transparent 1px);
+  background-size:3px 3px,7px 7px;
+  background-position:0 0,1px 2px;
+}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:.06em}
+a:hover{color:var(--ember)}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.rule{height:1px;background:var(--rule);width:100%}
+
+/* ============ NAV ============ */
+.nav{
+  position:sticky;top:0;z-index:30;
+  background:linear-gradient(var(--paper) 86%,rgba(240,234,216,0));
+  padding:18px 0 16px;
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:600;
+  font-variation-settings:"opsz" 36,"SOFT" 60;font-size:1.15rem;letter-spacing:.005em}
+.brand svg{flex:none}
+.nav-links{display:flex;gap:28px;font-family:var(--read);font-size:.95rem}
+.nav-links a{text-decoration:none;color:var(--ink);opacity:.78}
+.nav-links a:hover{opacity:1}
+.nav-phone{
+  font-family:var(--serif);font-weight:500;font-variation-settings:"opsz" 24,"SOFT" 50;
+  font-size:1.02rem;text-decoration:none;letter-spacing:.005em;color:var(--bark-dark);
+  border-bottom:1px solid var(--bark);padding-bottom:2px;
+}
+@media (max-width:780px){.nav-links{display:none}}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;padding:clamp(40px,8vw,90px) 0 clamp(40px,7vw,70px);
+  border-bottom:1px solid var(--rule);
+}
+.hero-eyebrow{
+  font-family:var(--read);font-size:.82rem;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--bark);font-weight:500;margin-bottom:clamp(18px,3vw,28px);
+}
+.hero-eyebrow .dot{display:inline-block;width:5px;height:5px;border-radius:50%;
+  background:var(--ember);vertical-align:middle;margin:0 .9em;transform:translateY(-1px)}
+.wordmark{
+  font-family:var(--serif);
+  font-weight:400;
+  font-variation-settings:"opsz" 144,"SOFT" 90,"wght" 380;
+  font-size:clamp(3.4rem,12vw,9.5rem);
+  line-height:.86;letter-spacing:-.022em;color:var(--moss);
+  margin:0;
+}
+.wordmark .br{display:block}
+.wordmark em{
+  font-style:italic;font-weight:380;color:var(--bark-dark);
+  font-variation-settings:"opsz" 144,"SOFT" 100,"wght" 380;
+}
+.hero-lede{
+  margin:clamp(28px,5vw,46px) 0 0;max-width:36ch;
+  font-family:var(--read);font-size:clamp(1.06rem,1.6vw,1.22rem);
+  font-variation-settings:"opsz" 16;
+  color:var(--ink);line-height:1.5;
+}
+.hero-meta{
+  margin-top:clamp(30px,5vw,46px);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px 36px;
+  border-top:1px solid var(--rule);padding-top:24px;max-width:780px;
+}
+.hero-meta dt{font-family:var(--read);font-size:.74rem;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--bark);font-weight:600;margin-bottom:8px}
+.hero-meta dd{margin:0;font-family:var(--serif);font-weight:430;
+  font-variation-settings:"opsz" 30,"SOFT" 50;font-size:1.05rem;color:var(--ink);line-height:1.35}
+.hero-meta dd a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px}
+.hero-meta dd a:hover{border-bottom-color:var(--ember)}
+.cta-row{margin-top:clamp(30px,5vw,42px);display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 22px;border-radius:2px;border:1px solid var(--moss);
+  font-family:var(--read);font-size:.92rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:600;text-decoration:none;transition:background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--moss);color:var(--paper)}
+.btn-primary:hover{background:var(--bark-dark);border-color:var(--bark-dark);color:var(--paper)}
+.btn-ghost{background:transparent;color:var(--moss)}
+.btn-ghost:hover{background:var(--moss);color:var(--paper)}
+.btn .arrow{display:inline-block;transition:transform .2s ease}
+.btn:hover .arrow{transform:translateX(3px)}
+
+/* Sprig decoration */
+.sprig{
+  position:absolute;right:clamp(-30px,-3vw,0px);top:clamp(70px,12vw,140px);
+  width:clamp(140px,22vw,300px);opacity:.55;pointer-events:none;color:var(--sage);
+}
+@media (max-width:860px){.sprig{top:auto;bottom:-30px;right:-40px;width:240px;opacity:.35}}
+
+/* ============ SECTION SHELLS ============ */
+section{padding:clamp(60px,9vw,110px) 0;position:relative}
+.s-head{display:flex;flex-wrap:wrap;gap:18px 60px;justify-content:space-between;
+  align-items:baseline;margin-bottom:clamp(36px,5vw,60px)}
+.s-eyebrow{font-family:var(--read);font-size:.78rem;letter-spacing:.32em;
+  text-transform:uppercase;color:var(--bark);font-weight:600}
+.s-title{
+  font-family:var(--serif);font-weight:380;
+  font-variation-settings:"opsz" 96,"SOFT" 70;
+  font-size:clamp(2rem,4.6vw,3.4rem);
+  line-height:1.02;letter-spacing:-.014em;
+  color:var(--moss);margin:8px 0 0;max-width:14ch;
+}
+.s-title em{font-style:italic;color:var(--bark-dark);font-weight:380}
+
+/* ============ DISHES ============ */
+.dishes{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%);
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.dish-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:clamp(28px,4vw,46px);column-gap:clamp(40px,5vw,72px)}
+.dish{padding-top:24px;border-top:1px solid var(--moss);position:relative}
+.dish-num{font-family:var(--read);font-size:.82rem;letter-spacing:.24em;
+  color:var(--bark);font-weight:600;margin-bottom:14px;display:flex;justify-content:space-between}
+.dish-num .tag{font-family:var(--read);font-style:italic;letter-spacing:.04em;
+  text-transform:none;color:var(--sage);font-weight:500}
+.dish h3{font-family:var(--serif);font-weight:420;
+  font-variation-settings:"opsz" 48,"SOFT" 70;
+  font-size:clamp(1.55rem,2.4vw,2.05rem);line-height:1.05;letter-spacing:-.012em;
+  color:var(--moss);margin:0 0 14px}
+.dish p{margin:0;font-family:var(--read);font-size:1rem;line-height:1.55;
+  color:var(--ink);opacity:.88;max-width:38ch}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(40px,6vw,90px);align-items:start}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+.about p{font-family:var(--read);font-size:clamp(1.06rem,1.5vw,1.18rem);
+  font-variation-settings:"opsz" 18;line-height:1.62;color:var(--ink);
+  margin:0 0 1.1em;max-width:54ch}
+.about p:first-of-type::first-letter{
+  font-family:var(--serif);font-size:4.2em;font-weight:430;
+  font-variation-settings:"opsz" 144,"SOFT" 80;
+  float:left;line-height:.86;padding:.06em .12em 0 0;color:var(--bark-dark);
+}
+.facts{border-left:1px solid var(--rule);padding-left:clamp(20px,3vw,38px)}
+.facts dt{font-family:var(--read);font-size:.72rem;letter-spacing:.3em;
+  text-transform:uppercase;color:var(--bark);font-weight:600;margin-top:18px}
+.facts dt:first-of-type{margin-top:0}
+.facts dd{margin:6px 0 0;font-family:var(--serif);font-weight:430;
+  font-variation-settings:"opsz" 24,"SOFT" 60;font-size:1.02rem;color:var(--ink)}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chip{font-family:var(--read);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--moss);border:1px solid var(--rule);padding:6px 12px;border-radius:999px;
+  font-weight:600}
+
+/* ============ VISIT ============ */
+.visit{background:var(--moss);color:var(--paper);border-top:1px solid var(--moss-2)}
+.visit .s-eyebrow{color:#C8B891}
+.visit .s-title{color:var(--paper)}
+.visit .s-title em{color:#E0BF8B}
+.visit-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(40px,5vw,80px);align-items:start}
+@media (max-width:820px){.visit-grid{grid-template-columns:1fr}}
+.visit dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 28px;align-items:baseline}
+.visit dt{font-family:var(--read);font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;
+  color:#C8B891;font-weight:600;padding-top:6px}
+.visit dd{margin:0;font-family:var(--serif);font-weight:430;
+  font-variation-settings:"opsz" 30,"SOFT" 60;font-size:clamp(1.05rem,1.6vw,1.25rem);
+  color:var(--paper);line-height:1.4}
+.visit dd a{color:inherit;text-decoration:underline;text-decoration-thickness:.06em;
+  text-decoration-color:rgba(240,234,216,.4);text-underline-offset:.2em}
+.visit dd a:hover{text-decoration-color:#E0BF8B;color:#E0BF8B}
+.visit-note{font-family:var(--read);font-style:italic;color:rgba(240,234,216,.65);
+  font-size:.95rem;margin-top:22px;line-height:1.5;max-width:34ch}
+.map-frame{
+  border:1px solid var(--moss-2);background:var(--moss-2);
+  position:relative;aspect-ratio:1/1.1;border-radius:2px;overflow:hidden;
+}
+.map-frame::before{
+  content:"";position:absolute;inset:0;
+  background:
+    repeating-linear-gradient(0deg,transparent 0 40px,rgba(232,219,180,.05) 40px 41px),
+    repeating-linear-gradient(90deg,transparent 0 40px,rgba(232,219,180,.05) 40px 41px),
+    radial-gradient(circle at 50% 48%,rgba(180,80,42,.35) 0,rgba(180,80,42,0) 60%);
+}
+.pin{
+  position:absolute;left:50%;top:48%;transform:translate(-50%,-100%);color:var(--paper);
+  font-family:var(--serif);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;
+  text-align:center;line-height:1.3;
+}
+.pin svg{margin:0 auto 8px;color:#E0BF8B}
+.pin small{display:block;font-family:var(--read);font-style:italic;letter-spacing:.04em;
+  text-transform:none;color:#C8B891;margin-top:4px}
+
+/* ============ FOOTER ============ */
+footer{padding:46px 0 38px;border-top:1px solid var(--rule);background:var(--paper)}
+.foot{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between;align-items:center}
+.foot-brand{font-family:var(--serif);font-weight:480;
+  font-variation-settings:"opsz" 36,"SOFT" 70;font-size:1.1rem;letter-spacing:.005em;
+  color:var(--moss)}
+.foot small{font-family:var(--read);font-size:.82rem;color:var(--bark);letter-spacing:.04em}
+.foot-tel{font-family:var(--serif);color:var(--bark-dark);text-decoration:none;
+  border-bottom:1px solid var(--bark);padding-bottom:2px;font-size:1.02rem}
+
+/* ============ REVEAL (no JS) ============ */
+@supports (animation-timeline: view()) {
+  .reveal{
+    animation:rise both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 24%;
+  }
+  @keyframes rise{
+    from{opacity:0;transform:translateY(1.4rem)}
+    to{opacity:1;transform:translateY(0)}
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="Cinnamon Tree, home">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <path d="M12 2c-3 4-5 6-5 10a5 5 0 0 0 10 0c0-4-2-6-5-10z" stroke="#7A4A2A"/>
+        <path d="M12 12v10" stroke="#7A4A2A"/>
+        <path d="M9 17c1 .6 2 .6 3 0M9 20c1 .6 2 .6 3 0" stroke="#8B9B7E"/>
+      </svg>
+      Cinnamon Tree
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#dishes">Kitchen</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="nav-phone" href="tel:+441509265980">01509 265 980</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-eyebrow">Bangladeshi <span class="dot"></span> Indian <span class="dot"></span> Loughborough</div>
+    <h1 class="wordmark">
+      <span class="br">Cinnamon</span>
+      <em>Tree.</em>
+    </h1>
+    <p class="hero-lede">A neighbourhood kitchen on Lansdowne Drive — slow-cooked curries, freshly-baked breads and plentiful, generously-proportioned plates, served to your table or delivered to your door.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+441509265980"><span>Book a table</span><span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#dishes"><span>See the kitchen</span><span class="arrow">↓</span></a>
+    </div>
+
+    <dl class="hero-meta">
+      <div>
+        <dt>Find us</dt>
+        <dd>Lansdowne Drive,<br>Loughborough LE11 2BX</dd>
+      </div>
+      <div>
+        <dt>Open</dt>
+        <dd>Daily from 5pm<br>Dine in &middot; takeaway &middot; delivery</dd>
+      </div>
+      <div>
+        <dt>Bookings</dt>
+        <dd><a href="tel:+441509265980">01509 265 980</a></dd>
+      </div>
+    </dl>
+
+    <!-- Cinnamon sprig SVG -->
+    <svg class="sprig" viewBox="0 0 200 280" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+      <path d="M100 10 C90 60, 95 130, 105 270" stroke-linecap="round"/>
+      <path d="M100 60 C70 56, 50 40, 36 22 C50 50, 70 70, 100 76" fill="rgba(139,155,126,.18)" stroke-linejoin="round"/>
+      <path d="M100 100 C130 96, 152 80, 168 60 C150 90, 130 110, 100 116" fill="rgba(139,155,126,.18)" stroke-linejoin="round"/>
+      <path d="M100 150 C72 146, 52 130, 38 110 C52 140, 72 158, 100 166" fill="rgba(139,155,126,.18)" stroke-linejoin="round"/>
+      <path d="M100 200 C128 196, 150 180, 164 158 C148 190, 128 210, 100 216" fill="rgba(139,155,126,.18)" stroke-linejoin="round"/>
+      <path d="M100 250 C84 248, 70 240, 60 226" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ DISHES ============ -->
+<section class="dishes" id="dishes">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <div>
+        <div class="s-eyebrow">From the kitchen</div>
+        <h2 class="s-title">Quietly famous<br><em>for the lamb shank.</em></h2>
+      </div>
+      <p style="max-width:36ch;font-family:var(--read);font-style:italic;color:var(--bark-dark);
+        font-size:1rem;line-height:1.5;margin:0">Four dishes regulars come back for. The rest of the menu sits inside, with a few specials chalked up on most evenings.</p>
+    </div>
+
+    <div class="dish-grid">
+
+      <article class="dish reveal">
+        <div class="dish-num"><span>No. 01</span><span class="tag">house favourite</span></div>
+        <h3>Lamb shank, minted curry sauce</h3>
+        <p>Slow-braised until the shank falls off the bone, finished in a fragrant sauce lifted with fresh mint and green chilli. Plentiful and impeccably cooked.</p>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-num"><span>No. 02</span><span class="tag">tandoor</span></div>
+        <h3>Tandoori chicken masala</h3>
+        <p>Marinated overnight, charred in the clay oven, then simmered into a deep, brick-red masala. The dish reviewers keep mentioning by name.</p>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-num"><span>No. 03</span><span class="tag">to begin</span></div>
+        <h3>Chicken tikka</h3>
+        <p>Yoghurt-soft, smoky on the edges. Served plain on a sizzler — the way you want it before a longer feast.</p>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish-num"><span>No. 04</span><span class="tag">from the oven</span></div>
+        <h3>Kulcha &amp; naan, baked to order</h3>
+        <p>Pulled from the tandoor while you wait. The kulcha is a quiet hero — soft, lightly-stuffed, a regulars' favourite alongside any of the slower curries.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="s-eyebrow">About the place</div>
+      <h2 class="s-title">A neighbourhood<br><em>regular's regular.</em></h2>
+    </div>
+
+    <div>
+      <p>Cinnamon Tree has been quietly feeding Lansdowne Drive and the streets around it for years. Bangladeshi and North-Indian cooking, made the long way — fresh spice blends, marinades that sit overnight, breads pulled out of the tandoor at the table.</p>
+      <p>The room is peaceful and family-friendly, the portions generous, and the kitchen takes the same care over a midweek collection as it does over a Friday-night table. Vegetarian, vegan and gluten-free options are on the menu, and everything served is halal.</p>
+
+      <dl class="facts">
+        <dt>Cuisine</dt>
+        <dd>Bangladeshi · Indian · Balti</dd>
+        <dt>Service</dt>
+        <dd>Dine in · takeaway · home delivery</dd>
+        <dt>Suitable for</dt>
+        <dd>Families · groups · quiet evenings</dd>
+      </dl>
+
+      <div class="tag-row">
+        <span class="chip">Halal</span>
+        <span class="chip">Vegetarian</span>
+        <span class="chip">Vegan options</span>
+        <span class="chip">Gluten-free options</span>
+        <span class="chip">Wheelchair access</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <div>
+        <div class="s-eyebrow">Visit</div>
+        <h2 class="s-title">Lansdowne Drive,<br><em>Loughborough.</em></h2>
+      </div>
+    </div>
+
+    <div class="visit-grid">
+      <dl class="reveal">
+        <dt>Address</dt>
+        <dd>Lansdowne Drive,<br>Loughborough,<br>Leicestershire LE11 2BX</dd>
+
+        <dt>Hours</dt>
+        <dd>Open daily from 5pm<br><span style="font-size:.92rem;opacity:.78">Last orders vary — call to confirm</span></dd>
+
+        <dt>Phone</dt>
+        <dd><a href="tel:+441509265980">01509 265 980</a></dd>
+
+        <dt>Order</dt>
+        <dd><a href="tel:+441509265980">Call to place an order</a><br><span style="font-size:.92rem;opacity:.78">Delivery within local Loughborough area</span></dd>
+
+        <dt>Directions</dt>
+        <dd><a href="https://maps.google.com/?q=Cinnamon+Tree+Lansdowne+Drive+Loughborough+LE11+2BX" target="_blank" rel="noopener">Open in Google Maps →</a></dd>
+      </dl>
+
+      <div class="map-frame reveal" aria-hidden="true">
+        <div class="pin">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M12 22s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/>
+            <circle cx="12" cy="9" r="2.4"/>
+          </svg>
+          Cinnamon Tree
+          <small>Lansdowne Drive · LE11 2BX</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">Cinnamon Tree</div>
+    <a class="foot-tel" href="tel:+441509265980">01509 265 980 · Lansdowne Dr, Loughborough</a>
+    <small>© Cinnamon Tree, Loughborough</small>
+  </div>
+</footer>
+
+</body>
+</html>
